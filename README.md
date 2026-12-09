@@ -2,7 +2,7 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/envoisms.svg)](https://pypi.org/project/envoisms/)
 [![Python versions](https://img.shields.io/pypi/pyversions/envoisms.svg)](https://pypi.org/project/envoisms/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/n4ouri/envoisms-python/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/envoisms/envoisms-python/blob/main/LICENSE)
 
 Official Python SDK for [EnvoiSMS.ma](https://envoisms.ma) — the direct-operator **SMS**, **WhatsApp Business (WABA)** and **OTP verification** API platform for Morocco (Maroc). One client, one API key, four channels.
 

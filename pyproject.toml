@@ -37,5 +37,5 @@ dependencies = [
 Homepage = "https://envoisms.ma"
 Documentation = "https://envoisms.ma/fr/docs/"
 Pricing = "https://envoisms.ma/fr/tarifs/"
-Repository = "https://github.com/n4ouri/envoisms-python"
-"Bug Tracker" = "https://github.com/n4ouri/envoisms-python/issues"
+Repository = "https://github.com/envoisms/envoisms-python"
+"Bug Tracker" = "https://github.com/envoisms/envoisms-python/issues"
